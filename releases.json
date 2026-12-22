@@ -1,5 +1,14 @@
 [
   {
+    "title": "PAMONHA - Single",
+    "artist": "QYRELLE",
+    "date": "2026-12-21",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/08/9c/29089ca8-6c75-aca8-2bc7-51efebabc5db/7333613306669.jpg/100x100bb.jpg",
+    "appleUrl": "https://music.apple.com/us/album/pamonha-single/6842952301?uo=4",
+    "spotifyUrl": "",
+    "source": "Apple Music"
+  },
+  {
     "title": "NO SOM - Single",
     "artist": "QYRELLE",
     "date": "2026-12-15",
@@ -725,15 +734,6 @@
     "date": "2026-06-05",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/51/ef/b351ef64-6c75-2eab-2531-0679ccc30608/7333591487565.jpg/100x100bb.jpg",
     "appleUrl": "https://music.apple.com/us/album/senpai-n%C3%A3o-v%C3%AA-stems-single/6776912179?uo=4",
-    "spotifyUrl": "",
-    "source": "Apple Music"
-  },
-  {
-    "title": "Decide Baile Clash - Single",
-    "artist": "QYRELLE",
-    "date": "2026-05-27",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/d4/19/d2d419a0-63a3-a194-c80c-3ffe4c6318e0/7333583568142.jpg/100x100bb.jpg",
-    "appleUrl": "https://music.apple.com/us/album/decide-baile-clash-single/6773572144?uo=4",
     "spotifyUrl": "",
     "source": "Apple Music"
   },
